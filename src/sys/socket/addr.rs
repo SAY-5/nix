@@ -807,6 +807,7 @@ impl SockaddrLike for () {
 
 /// An IPv4 socket address
 #[cfg(feature = "net")]
+#[cfg_attr(docsrs, doc(cfg(feature = "net")))]
 #[repr(transparent)]
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub struct SockaddrIn(libc::sockaddr_in);
@@ -954,6 +955,7 @@ impl std::str::FromStr for SockaddrIn {
 
 /// An IPv6 socket address
 #[cfg(feature = "net")]
+#[cfg_attr(docsrs, doc(cfg(feature = "net")))]
 #[repr(transparent)]
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub struct SockaddrIn6(libc::sockaddr_in6);
